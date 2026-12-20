@@ -1,0 +1,76 @@
+{
+  "item": {
+    "id": "miniyuanyuan",
+    "restype": "canopus",
+    "name": "迷你阮阮",
+    "description": "## 迷你沅沅 | 小米手环本地 AI\n\n将 MiniYuanYuan 轻量级语言模型移植到小米手环，基于 Canopus 原生运行，实现完全离线的 AI 对话。无需联网，无需手机协助，所有推理均在手环本地完成。\n\n采用 **19.71M 参数模型**，结合 INT4 量化与 ARM DSP 指令优化，安装包仅约 11 MB。支持九宫格拼音输入、流式输出、自动防息屏、长回复翻页及实时性能统计。\n\n适配小米手环 9 Pro、10、10 Pro、11 的部分固件。\n\n**移植作者：ACDAAB157**  \n**开源模型：[MiniYuanYuan](https://github.com/deng-cn/MiniYuanYuan)**  \n**运行框架：[Canopus](https://github.com/AstralSightStudios/Canopus)**",
+    "preview": [
+      "media/01-home.png",
+      "media/02-keyboard.png",
+      "media/03-chat.png"
+    ],
+    "icon": "media/icon.webp",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "ACDAAB",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9p": {
+      "version": "0.12.0",
+      "file_name": "downloads/miniyuanyuan-0.12.0-xiaomi-band-9-pro.canopus",
+      "versionCode": 12,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-9-pro-3.1.190"
+        ]
+      }
+    },
+    "xmb10": {
+      "version": "0.12.0",
+      "file_name": "downloads/miniyuanyuan-0.12.0-xiaomi-band-10.canopus",
+      "versionCode": 12,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-3.1.28",
+          "xiaomi-band-10-3.1.33"
+        ]
+      }
+    },
+    "xmb10p": {
+      "version": "0.12.0",
+      "file_name": "downloads/miniyuanyuan-0.12.0-xiaomi-band-10-pro.canopus",
+      "versionCode": 12,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-pro-3.101.043"
+        ]
+      }
+    },
+    "xmb11": {
+      "version": "0.12.0",
+      "file_name": "downloads/miniyuanyuan-0.12.0-xiaomi-band-11.canopus",
+      "versionCode": 12,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-11-4.100.155",
+          "xiaomi-band-11-4.100.179",
+          "xiaomi-band-11-4.100.188",
+          "xiaomi-band-11-4.100.211",
+          "xiaomi-band-11-4.100.230"
+        ]
+      }
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
