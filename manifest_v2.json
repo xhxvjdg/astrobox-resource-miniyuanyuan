@@ -21,9 +21,9 @@
   "links": [],
   "downloads": {
     "xmb9p": {
-      "version": "0.12.0",
-      "file_name": "downloads/miniyuanyuan-0.12.0-xiaomi-band-9-pro.canopus",
-      "versionCode": 12,
+      "version": "0.13.0",
+      "file_name": "downloads/miniyuanyuan-0.13.0-xiaomi-band-9-pro.canopus",
+      "versionCode": 13,
       "canopus": {
         "abi": 2,
         "targets": [
@@ -32,9 +32,9 @@
       }
     },
     "xmb10": {
-      "version": "0.12.0",
-      "file_name": "downloads/miniyuanyuan-0.12.0-xiaomi-band-10.canopus",
-      "versionCode": 12,
+      "version": "0.13.0",
+      "file_name": "downloads/miniyuanyuan-0.13.0-xiaomi-band-10.canopus",
+      "versionCode": 13,
       "canopus": {
         "abi": 2,
         "targets": [
@@ -44,9 +44,9 @@
       }
     },
     "xmb10p": {
-      "version": "0.12.0",
-      "file_name": "downloads/miniyuanyuan-0.12.0-xiaomi-band-10-pro.canopus",
-      "versionCode": 12,
+      "version": "0.13.0",
+      "file_name": "downloads/miniyuanyuan-0.13.0-xiaomi-band-10-pro.canopus",
+      "versionCode": 13,
       "canopus": {
         "abi": 2,
         "targets": [
@@ -55,9 +55,9 @@
       }
     },
     "xmb11": {
-      "version": "0.12.0",
-      "file_name": "downloads/miniyuanyuan-0.12.0-xiaomi-band-11.canopus",
-      "versionCode": 12,
+      "version": "0.13.0",
+      "file_name": "downloads/miniyuanyuan-0.13.0-xiaomi-band-11.canopus",
+      "versionCode": 13,
       "canopus": {
         "abi": 2,
         "targets": [
